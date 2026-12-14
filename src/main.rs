@@ -17,7 +17,7 @@ fn main() {
             "03" => days::day03::solve(args[1].as_str()),
             "04" => days::day04::solve(args[1].as_str()),
             "05" => days::day05::solve(args[1].as_str()),
-            // "06" => days::day06::solve(args[1].as_str()),
+            "06" => days::day06::solve(args[1].as_str()),
             // "07" => days::day07::solve(args[1].as_str()),
             // "08" => days::day08::solve(args[1].as_str()),
             _ => panic!("Unknown day! Days accepted: 01 to 12"),
